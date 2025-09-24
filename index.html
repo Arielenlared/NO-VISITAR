@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>No Visitar — Territorios</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#0b4f6c" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1>No Visitar</h1>
+    </header>
+
+    <main id="main">
+      <section id="home" class="screen">
+        <div class="controls">
+          <input id="search" placeholder="Buscar territorio o dirección..." />
+          <button id="show-map-image" class="btn">Ver imagen general</button>
+        </div>
+        <ul id="territory-list" class="list"></ul>
+      </section>
+
+      <section id="territory-detail" class="screen hidden">
+        <button id="back-to-list" class="btn small">← Volver</button>
+        <h2 id="detail-title"></h2>
+        <ul id="addresses-list" class="list"></ul>
+        <div class="detail-actions">
+          <button id="send-email" class="btn">Enviar nueva dirección por email</button>
+        </div>
+      </section>
+
+      <section id="map-image" class="screen hidden">
+        <button id="back-from-image" class="btn small">← Volver</button>
+        <div class="image-wrap">
+          <img id="territorios-img" src="assets/territorios.png" alt="Imagen general de territorios" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>Solo lectura — App PWA</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
